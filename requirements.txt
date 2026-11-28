@@ -1,0 +1,5 @@
+pandas>=2.0
+matplotlib>=3.9
+bokeh>=3.0
+pygwalker>=0.4
+numpy
