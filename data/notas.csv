@@ -1,0 +1,2416 @@
+id_estudiante,curso,bimestre,nota
+21,Ciencia y Tecnología,3,15
+10,Historia,4,17
+84,Ciencia y Tecnología,3,12
+97,Inglés,3,14
+52,Historia,1,12
+120,Matemática,4,15
+13,Inglés,3,18
+75,Matemática,1,8
+78,Matemática,2,8
+105,Historia,2,13
+33,Matemática,4,18
+107,Comunicación,2,12
+27,Ciencia y Tecnología,1,12
+120,Ciencia y Tecnología,1,15
+89,Comunicación,4,15
+6,Ciencia y Tecnología,4,14
+113,Matemática,2,11
+69,Historia,3,19
+89,Comunicación,1,15
+38,Comunicación,1,17
+94,Historia,1,12
+99,Historia,1,11
+51,Inglés,3,12
+10,Ciencia y Tecnología,1,15
+88,Inglés,1,13
+25,Comunicación,3,10
+7,Inglés,3,14
+57,Historia,2,17
+112,Matemática,4,10
+77,Matemática,4,14
+105,Comunicación,4,11
+3,Historia,1,14
+66,Historia,2,15
+51,Historia,2,14
+60,Historia,3,18
+70,Inglés,3,15
+67,Historia,2,15
+70,Ciencia y Tecnología,4,12
+87,Comunicación,1,11
+33,Matemática,3,13
+45,Comunicación,3,16
+62,Matemática,3,10
+95,Ciencia y Tecnología,2,9
+9,Inglés,2,13
+77,Ciencia y Tecnología,3,15
+99,Matemática,2,8
+21,Ciencia y Tecnología,1,14
+44,Inglés,2,16
+114,Comunicación,2,16
+34,Historia,4,12
+78,Ciencia y Tecnología,3,11
+32,Ciencia y Tecnología,3,11
+23,Matemática,4,10
+88,Ciencia y Tecnología,3,17
+71,MATEMÁTICA,3,8
+23,Comunicación,2,13
+32,Matemática,2,
+74,ingles ,1,8
+70,Matemática,1,10
+27,Comunicación,4,14
+104,Matemática,1,13
+44,Inglés,3,18
+24,Ciencia y Tecnología,4,15
+90,Matemática,1,14
+118,Inglés,3,14
+117,Comunicación,3,15
+66,Comunicación,1,12
+106,Ciencia y Tecnología,2,13
+83,Historia,3,15
+61,Ciencia y Tecnología,4,16
+89,Inglés,4,15
+22,Inglés,4,13
+111,Ciencia y Tecnología,3,17
+30,Historia,4,12
+12,Ciencia y Tecnología,2,11
+99,Historia,3,13
+59,Inglés,4,13
+81,Comunicación,2,12
+94,Ciencia y Tecnología,1,11
+71,Historia,4,14
+59,Historia,4,14
+31,Historia,3,16
+9,Historia,4,14
+57,Ciencia y Tecnología,4,15
+11,Ciencia y Tecnología,4,15
+107,Comunicación,1,s/n
+68,Comunicación,1,11
+42,Historia,1,11
+13,Historia,4,18
+60,Matemática,2,12
+26,Ciencia y Tecnología,2,14
+59,Comunicación,2,10
+40,Matemática,3,8
+110,Comunicación,4,11
+59,Ciencia y Tecnología,3,12
+46,Matemática,1,12
+70,Comunicación,2,13
+49,Comunicación,1,13
+54,Ciencia y Tecnología,1,11
+40,Comunicación,2,11
+118,Ciencia y Tecnología,1,11
+25,Matemática,3,10
+56,Comunicación,2,13
+86,Historia,2,16
+11,Historia,3,15
+13,Comunicación,4,18
+92,Matemática,1,13
+120,Historia,2,17
+17,Inglés,1,15
+93,Comunicación,2,12
+111,Matemática,3,14
+72,Ciencia y Tecnología,3,15
+37,Ciencia y Tecnología,2,13
+17,Matemática,2,15
+117,Historia,2,13
+117,Inglés,2,12
+13,Inglés,1,18
+90,Ciencia y Tecnología,2,11
+28,Inglés,3,11
+11,Ciencia y Tecnología,3,15
+48,Matemática,2,11
+37,Inglés,2,16
+49,Historia,1,15
+120,Comunicación,3,18
+3,Comunicación,1,12
+42,Inglés,3,12
+52,Historia,2,11
+82,Comunicación,3,15
+117,Inglés,3,12
+13,Ciencia y Tecnología,4,18
+6,Matemática,1,10
+80,Ciencia y Tecnología,3,13
+108,Historia,4,13
+100,Inglés,2,13
+11,Ciencia y Tecnología,1,12
+115,Historia,2,10
+77,Inglés,2,15
+28,Inglés,4,10
+12,Historia,2,11
+85,Ciencia y Tecnología,1,15
+27,Ciencia y Tecnología,3,12
+22,Matemática,3,13
+63,Matemática,3,9
+21,Comunicación,4,13
+113,Ciencia y Tecnología,1,12
+51,Matemática,1,9
+74,Matemática,3,12
+18,Matemática,3,13
+24,Comunicación,1,12
+18,INGLES,2,16
+48,Matemática,1,11
+42,Ciencia y tecnologia,2,9
+87,Inglés,4,17
+93,Inglés,3,12
+57,Ciencia y Tecnología,1,10
+68,Historia,4,16
+102,Comunicación,2,13
+32,Historia,1,12
+70,Comunicación,3,17
+59,Inglés,2,9
+87,Historia,2,13
+75,Historia,4,10
+88,Comunicación,4,16
+48,Matemática,3,14
+111,Historia,2,15
+41,Ciencia y Tecnología,2,16
+63,Inglés,4,12
+80,Ciencia y tecnologia,4,10
+104,Inglés,1,14
+26,Ciencia y Tecnología,1,9
+109,Ciencia y Tecnología,3,8
+70, matematica,3,12
+55,Comunicación,4,11
+23,Ciencia y Tecnología,3,11
+41,Matemática,3,16
+33,Comunicación,4,16
+116,Matemática,4,10
+32,Ciencia y Tecnología,2,12
+46,Matemática,3,13
+10,historia ,1,15
+90,Ciencia y Tecnología,3,15
+2,Ciencia y Tecnología,2,11
+20,Comunicación,4,14
+12,Historia,4,14
+87,Inglés,1,13
+62,Inglés,3,8
+13,Comunicación,3,16
+69,Matemática,2,14
+99,Comunicación,4,15
+22,Ciencia y Tecnología,3,17
+110,Inglés,1,6
+90,Ciencia y Tecnología,1,15
+61,Ciencia y Tecnología,3,18
+25,Historia,2,13
+43,Comunicación,2,8
+62,Comunicación,2,11
+22,Historia,3,16
+101,Ciencia y Tecnología,4,17
+113,Inglés,1,16
+114,Historia,1,13
+54,Inglés,2,13
+48,Ciencia y Tecnología,2,13
+56,Inglés,3,11
+25,Comunicación,2,8
+90,Historia,2,15
+15,Historia,1,14
+71,Ciencia y Tecnología,3,14
+77,Historia,3,17
+34,Historia,2,12
+4,Ciencia y Tecnología,2,14
+114,Historia,2,18
+24,Matemática,2,12
+101,Matemática,2,12
+116,Comunicación,3,18
+55,Historia,4,15
+99,Matemática,1,8
+5,Historia,1,15
+24,Matemática,4,14
+79,Comunicación,3,14
+80,Historia,4,99
+79,Inglés,4,13
+94,Comunicación,4,13
+19,Matemática,2,15
+44,Comunicación,4,17
+101,Ciencia y Tecnología,2,15
+34,Ciencia y Tecnología,3,12
+113,Ciencia y Tecnología,3,15
+110,Historia,2,12
+39,Comunicación,2,17
+22,Inglés,1,14
+72,Ciencia y Tecnología,2,11
+26,Historia,3,14
+15,Matemática,3,11
+84,Inglés,2,15
+89,Inglés,1,11
+75,Ciencia y Tecnología,4,9
+80,Historia,3,13
+116,Historia,4,15
+33,Inglés,3,16
+73,Inglés,2,18
+62,Comunicación,3,14
+40,Historia,3,15
+91,Matemática,1,12
+31,Comunicación,2,16
+64,Comunicación,1,10
+70,Matemática,2,13
+94,Ciencia y Tecnología,3,11
+81,Matemática,2,10
+33,Ciencia y Tecnología,4,13
+45,Matemática,2,13
+21,Historia,1,13
+82,Historia,2,12
+57,Inglés,2,16
+19,Comunicación,4,17
+89,Inglés,3,16
+34,Ciencia y Tecnología,1,7
+8,Ciencia y Tecnología,2,14
+55,Inglés,3,15
+41,Matemática,1,16
+94,Inglés,3,12
+43,Historia,1,9
+87,Comunicación,3,15
+102,Matemática,1,10
+71,Ciencia y Tecnología,4,14
+85,Comunicación,1,17
+93,Ciencia y Tecnología,3,9
+9,Matemática,4,13
+92,Historia,1,15
+120,Matemática,3,16
+99,Historia,3,13
+58,Comunicación,3,12
+30,Matemática,3,11
+105,Inglés,2,11
+14,Historia,4,14
+3,Ciencia y Tecnología,2,9
+4,Comunicación,4,13
+34,Historia,3,10
+3,Ciencia y Tecnología,1,12
+65,Ciencia y Tecnología,2,16
+29,Comunicación,2,13
+65,Matemática,2,12
+49,Historia,4,17
+7,Comunicación,1,13
+26,Comunicación,4,15
+66,Ciencia y Tecnología,2,14
+76,Inglés,3,9
+32,Matemática,1,14
+46,Comunicación,3,15
+120,Historia,4,13
+120,Matemática,1,14
+23,Matemática,1,5
+73,Comunicación,1,18
+76,Inglés,2,10
+79,Historia,3,12
+114,Ciencia y Tecnología,1,12
+54,Comunicación,1,14
+55,Comunicación,2,16
+102,Comunicación,1,17
+106,Inglés,1,11
+108,Ciencia y Tecnología,3,13
+13,Matemática,1,13
+4,Ciencia y Tecnología,3,14
+59,Matemática,2,10
+23,Historia,2,12
+4,Inglés,2,14
+35,Inglés,2,11
+111,Ciencia y Tecnología,2,15
+21,Matemática,3,11
+43,Inglés,4,13
+53,Comunicación,1,16
+91,Inglés,2,16
+48,Inglés,1,12
+8,Historia,2,12
+77,Inglés,4,16
+95,Inglés,3,9
+60,Historia,4,16
+70,Comunicación,4,14
+25,Inglés,4,9
+64,Ciencia y Tecnología,2,10
+62,Matemática,2,11
+65,Inglés,2,12
+3,Ciencia y Tecnología,4,12
+97,Historia,2,15
+108,Comunicación,1,12
+50,Comunicación,3,17
+74,Comunicación,4,14
+49,Matemática,2,12
+98,Historia,2,17
+89,Matemática,1,13
+89,Historia,3,16
+15,Ciencia y Tecnología,4,
+79,Historia,2,14
+43,Inglés,4,13
+18,Ciencia y Tecnología,3,14
+48,Comunicación,1,16
+56,Matemática,3,7
+85,Inglés,1,13
+98,Inglés,3,17
+46,Matemática,4,6
+84,Inglés,3,9
+35,Inglés,3,11
+67,Ciencia y Tecnología,3,15
+15,Historia,4,15
+38,Historia,4,17
+102,Matemática,2,13
+109,Matemática,4,12
+109,Comunicación,1,13
+83,Ciencia y Tecnología,3,10
+88,Comunicación,2,16
+12,Matemática,1,11
+29,Comunicación,1,12
+55,Matemática,4,12
+21,Inglés,3,14
+96,Inglés,4,17
+5,Comunicación,1,13
+88,Historia,1,13
+109,Inglés,1,11
+100,Ciencia y Tecnología,3,11
+6,Ciencia y Tecnología,2,12
+18,Inglés,3,16
+107,Comunicación,4,13
+71,Comunicación,1,13
+15,Ciencia y Tecnología,3,11
+39,Comunicación,4,16
+88,Ciencia y Tecnología,1,14
+116,Inglés,1,14
+80,Comunicación,1,14
+52,Ciencia y Tecnología,2,10
+41,Historia,4,17
+66,Ciencia y Tecnología,3,15
+117,Historia,1,12
+107,Comunicación,3,17
+11,Inglés,1,12
+104,Ciencia y Tecnología,2,11
+80,Historia,1,14
+68,Matemática,2,13
+109,Historia,2,13
+69,Inglés,4,16
+99,Ciencia y Tecnología,3,12
+53,Inglés,2,13
+97,Comunicación,2,15
+78,Inglés,1,8
+1,Historia,3,16
+65,Comunicación,3,14
+69,Historia,4,16
+33,Ciencia y Tecnología,2,15
+74,Historia,2,12
+70,Inglés,2,14
+55,Comunicación,1,13
+45,Ciencia y Tecnología,4,12
+4,Historia,1,14
+62,Ciencia y Tecnología,1,10
+87,Historia,3,16
+109,Matemática,2,11
+101,Matemática,4,14
+117,Matemática,3,12
+9,Ciencia y Tecnología,1,13
+24,Inglés,1,10
+52,Matemática,4,11
+85,Inglés,3,16
+38,Inglés,4,16
+11,Historia,4,14
+110,Inglés,2,10
+103,Comunicación,3,18
+120,Ciencia y Tecnología,2,14
+16,Matemática,4,9
+80,Inglés,1,12
+53,Historia,3,16
+102,Ciencia y Tecnología,1,13
+32,Inglés,1,12
+24,Historia,4,13
+61,Matemática,1,14
+47,Inglés,1,13
+62,Inglés,1,10
+59,Historia,3,13
+96,Comunicación,2,13
+19,Ciencia y Tecnología,1,16
+12,Ciencia y Tecnología,4,9
+27,Matemática,3,14
+7,Inglés,4,12
+2,Comunicación,2,14
+27,Inglés,1,11
+67,Matemática,2,15
+47,Matemática,4,12
+115,Ciencia y Tecnología,3,9
+24,Historia,3,13
+86,Ciencia y Tecnología,1,11
+10,Inglés,1,16
+15,Ciencia y Tecnología,2,12
+90,Historia,3,13
+32,Historia,2,9
+70,Matemática,4,12
+118,Inglés,2,12
+30,Matemática,2,14
+36,Historia,4,16
+31,Inglés,2,15
+7,Ciencia y Tecnología,1,13
+102,Historia,2,16
+79,Matemática,1,11
+73,Historia,1,17
+47,Historia,2,14
+12,Inglés,2,9
+22,Inglés,2,14
+52,Inglés,2,10
+16,Comunicación,4,14
+60,Inglés,1,13
+111,Inglés,4,11
+20,Matemática,4,10
+87,Ciencia y Tecnología,1,12
+49,Matemática,3,18
+112,Inglés,3,10
+91,Inglés,4,15
+21,Comunicación,3,18
+9,Historia,2,15
+22,Comunicación,3,17
+100,Ciencia y Tecnología,2,12
+31,Historia,2,17
+98,Historia,3,15
+10,Comunicación,1,14
+25,Matemática,1,
+67,Inglés,2,17
+92,Inglés,1,13
+101,Comunicación,1,32
+15,Historia,3,14
+59,Historia,1,10
+91,Comunicación,2,13
+105,Matemática,4,15
+108,Matemática,3,9
+30,Historia,3,14
+96,Historia,2,14
+34,Inglés,1,8
+9,Historia,3,13
+51,MATEMÁTICA,2,10
+17,Comunicación,1,14
+63,Ciencia y Tecnología,4,15
+49,Inglés,3,17
+68,Historia,2,13
+91,Ciencia y Tecnología,4,16
+6,Historia,3,15
+72,Matemática,4,10
+73,Historia,3,17
+15,Matemática,2,12
+91,Comunicación,1,14
+81,Ciencia y Tecnología,2,11
+84,Comunicación,3,10
+79,Matemática,4,8
+28,Comunicación,1,12
+52,Comunicación,2,16
+42,Matemática,2,10
+101,Historia,2,16
+112,Ciencia y Tecnología,3,7
+56,Historia,1,13
+31,Matemática,3,11
+29,Inglés,4,14
+19,Comunicación,3,15
+89,Historia,4,15
+103,Inglés,3,16
+3,Matemática,4,13
+42,Ciencia y Tecnología,4,12
+65,Comunicación,2,13
+103,Matemática,3,15
+95,Matemática,4,14
+11,Matemática,4,14
+76,Comunicación,3,12
+9,Inglés,3,16
+22,Matemática,1,13
+119,Inglés,1,12
+7,Matemática,1,11
+15,Matemática,4,9
+73,Ciencia y Tecnología,1,10
+115,Comunicación,3,14
+94,Ciencia y Tecnología,2,12
+60,Ciencia y Tecnología,3,17
+70,Inglés,4,13
+14,Inglés,4,17
+111,comunicacion,2,14
+36,Matemática,1,13
+19,Matemática,1,13
+92,Ciencia y Tecnología,3,10
+71,Inglés,3,12
+97,Inglés,2,17
+15,Comunicación,3,11
+66,Comunicación,4,13
+68,Ciencia y Tecnología,2,15
+54,Comunicación,4,14
+22,Matemática,4,11
+84,Matemática,1,10
+81,Historia,4,12
+73,Inglés,3,16
+114,Inglés,2,17
+4,Comunicación,2,14
+76,Comunicación,2,11
+46,Historia,1,12
+40,Ciencia y Tecnología,3,11
+84,Matemática,3,9
+12,Ciencia y Tecnología,3,9
+73,Matemática,3,15
+30,Historia,1,14
+100,Historia,1,
+115,Comunicación,1,13
+31,Ciencia y Tecnología,3,17
+62,Matemática,1,5
+19,Inglés,3,17
+44,Ciencia y Tecnología,2,13
+98,Inglés,2,13
+57,Inglés,4,13
+15,Historia,2,16
+92,Inglés,2,11
+5,Historia,4,13
+111,Historia,1,17
+36,Comunicación,4,11
+27,Ciencia y Tecnología,2,12
+57,Inglés,1,12
+59,Matemática,4,12
+107,Matemática,2,17
+10,Comunicación,2,15
+64,Inglés,1,10
+40,Comunicación,4,12
+108,Comunicación,2,8
+39,Comunicación,1,15
+26,Ciencia y Tecnología,4,15
+88,Inglés,2,15
+53,Historia,2,18
+64,Historia,3,12
+79,Comunicación,1,14
+8,Ciencia y Tecnología,4,11
+72,Comunicación,4,12
+49,Comunicación,2,14
+104,Comunicación,4,13
+95,Historia,1,12
+110,Historia,1,14
+2,Matemática,4,12
+8,Historia,3,15
+76,Historia,3,12
+86,Ciencia y tecnologia,4,15
+116,Comunicación,2,15
+79,Inglés,2,14
+92,Comunicación,1,12
+108,Historia,3,13
+107,Historia,3,14
+16,Ciencia y Tecnología,4,12
+18,Ciencia y Tecnología,4,16
+28,Ciencia y Tecnología,1,13
+16,Comunicación,3,15
+15,Comunicación,4,15
+35,comunicacion,2,13
+40,Inglés,1,8
+64,Inglés,2,11
+76,Ciencia y Tecnología,3,7
+89,Ciencia y Tecnología,4,15
+46,Inglés,4,14
+33,Ciencia y Tecnología,3,12
+43,Historia,4,13
+35,Inglés,4,14
+60,Inglés,3,14
+53,Inglés,4,19
+1,Inglés,2,16
+65,Comunicación,4,12
+26,Inglés,3,10
+21,Ciencia y Tecnología,2,12
+72,Historia,2,13
+16,Inglés,2,11
+97,Comunicación,4,13
+66,Ciencia y Tecnología,1,13
+31,Ciencia y Tecnología,4,19
+67,Inglés,3,15
+37,Historia,1,15
+20,Matemática,3,12
+82,Inglés,1,10
+116,Ciencia y Tecnología,4,14
+119,Ciencia y Tecnología,1,15
+36,Comunicación,2,15
+42,Historia,4,14
+14,Matemática,4,14
+105,Comunicación,1,12
+78,Historia,4,14
+76,Matemática,3,6
+77,Historia,2,15
+49,Matemática,4,14
+54,Inglés,4,10
+1,Ciencia y Tecnología,1,12
+16,Historia,1,11
+16,Comunicación,1,13
+22,Comunicación,4,16
+6,Comunicación,2,14
+117,Inglés,4,15
+7,Matemática,2,13
+72,Matemática,3,11
+72,Matemática,2,9
+119,Inglés,4,17
+82,Ciencia y Tecnología,1,11
+6,Inglés,4,14
+40,Ciencia y Tecnología,2,6
+79,Matemática,3,13
+113,Ciencia y Tecnología,4,19
+50,Ciencia y Tecnología,1,16
+59,Ciencia y Tecnología,4,11
+107,Matemática,1,13
+7,Inglés,3,14
+30,Ciencia y Tecnología,4,15
+44,Matemática,2,18
+71,Comunicación,2,17
+106,Comunicación,2,15
+45,Inglés,1,13
+28,Inglés,1,7
+5,Comunicación,4,13
+78,Comunicación,4,14
+117,Ciencia y Tecnología,2,12
+114,Ciencia y Tecnología,2,15
+73,Inglés,4,13
+43,Matemática,2,8
+47,Ciencia y Tecnología,3,12
+28,Matemática,4,11
+81,Inglés,3,13
+108,Matemática,2,13
+25,Inglés,3,13
+46,Inglés,2,14
+110,Matemática,2,12
+72,Matemática,1,10
+109,Historia,4,14
+4,Ciencia y Tecnología,4,15
+4,Matemática,4,12
+43,Historia,2,13
+100,Inglés,3,12
+47,Ciencia y Tecnología,4,11
+63,Historia,4,15
+86,Ciencia y Tecnología,2,14
+26,Matemática,1,14
+44,Matemática,3,14
+74,Ciencia y Tecnología,4,12
+14,Inglés,1,17
+83,Comunicación,4,13
+11,Comunicación,2,16
+47,Comunicación,3,14
+92,Historia,4,14
+28,Historia,2,15
+19,Historia,2,17
+27,Inglés,4,14
+42,Historia,3,13
+118,Historia,4,14
+10,Historia,3,16
+29,Matemática,2,11
+56,Inglés,2,12
+30,Ciencia y Tecnología,3,14
+26,Historia,4,14
+16,Ciencia y Tecnología,1,14
+111,Inglés,2,10
+104,Historia,4,14
+37,Comunicación,4,15
+3,Historia,4,14
+56,Comunicación,1,11
+111,Matemática,1,13
+11,Comunicación,4,15
+93,Historia,4,12
+63,Comunicación,2,10
+91,Inglés,1,14
+9,Matemática,3,14
+60,Inglés,4,14
+51,Ciencia y Tecnología,3,14
+38,Historia,1,12
+13,Historia,1,17
+26,Comunicación,3,13
+91,Matemática,2,11
+103,Matemática,4,
+108,Ciencia y Tecnología,4,13
+38,Matemática,2,11
+77,Inglés,1,14
+2,Matemática,1,13
+99,Historia,4,11
+79,Comunicación,4,14
+20,Matemática,2,11
+113,Comunicación,2,17
+27,Historia,3,16
+87,Comunicación,2,
+91,Ciencia y Tecnología,2,13
+5,Matemática,4,13
+55,Ciencia y Tecnología,2,13
+56,Matemática,1,11
+57,Comunicación,1,14
+107,Ciencia y Tecnología,1,11
+14,Ciencia y Tecnología,3,15
+53,Matemática,2,13
+53,Comunicación,4,18
+65,Inglés,1,11
+101,Historia,4,17
+65,Ciencia y Tecnología,3,14
+38,Matemática,3,13
+22,Ciencia y Tecnología,2,14
+54,Historia,3,13
+106,Historia,3,13
+107,Ciencia y Tecnología,2,13
+23,Historia,3,14
+4,Historia,3,14
+56,Inglés,1,11
+2,Inglés,1,13
+49,Historia,3,17
+41,Comunicación,4,17
+109,Comunicación,3,8
+20,Matemática,1,9
+12,Comunicación,3,11
+99,Ciencia y Tecnología,1,11
+36,Inglés,4,13
+61,Historia,1,18
+35,Comunicación,3,15
+110,Historia,4,13
+92,Historia,3,12
+16,Comunicación,2,12
+11,Ciencia y Tecnología,2,14
+118,Comunicación,3,12
+109,Inglés,2,14
+120,Inglés,2,16
+48,Ciencia y Tecnología,1,13
+103,Historia,2,17
+40,Ciencia y Tecnología,1,12
+112,Comunicación,2,12
+98,Matemática,3,16
+92,Ciencia y Tecnología,4,16
+102,Comunicación,3,15
+119,Inglés,2,16
+25,Matemática,4,8
+67,Historia,3,17
+14,Historia,2,18
+63,Historia,3,14
+12,Matemática,2,13
+68,Inglés,1,13
+29,Ciencia y Tecnología,4,16
+21,Ciencia y Tecnología,4,15
+40,Comunicación,3,12
+40,Matemática,2,13
+30,Comunicación,2,13
+56,Comunicación,3,13
+50,Ciencia y Tecnología,3,13
+65,Ciencia y Tecnología,2,16
+112,Comunicación,4,13
+34,Inglés,3,10
+78,Comunicación,2,13
+23,Comunicación,4,12
+41,Ciencia y Tecnología,1,18
+12,Matemática,3,10
+111,Ciencia y Tecnología,1,--
+108,Ciencia y Tecnología,1,11
+75,Ciencia y Tecnología,3,10
+100,Historia,2,11
+41,Ciencia y Tecnología,3,16
+3,Comunicación,2,14
+106,Inglés,3,14
+43,Matemática,1,--
+15,Inglés,3,16
+54,Matemática,2,12
+30,Ciencia y Tecnología,1,12
+96,Matemática,2,12
+101,Ciencia y Tecnología,1,14
+99,Comunicación,2,12
+58,Historia,4,10
+102,Historia,1,14
+70,Ciencia y Tecnología,2,13
+22,Historia,1,15
+41,Historia,2,15
+79,Inglés,1,15
+20,Inglés,2,13
+50,Historia,3,15
+27,Inglés,3,14
+2,Ciencia y Tecnología,3,12
+60,Comunicación,2,15
+93,Ciencia y Tecnología,2,11
+38,Comunicación,3,15
+81,Comunicación,1,13
+97,Inglés,1,13
+64,Ciencia y Tecnología,1,11
+69,Ciencia y Tecnología,3,17
+83,Inglés,2,10
+107,Historia,2,15
+100,Ciencia y Tecnología,4,13
+116,Matemática,2,12
+94,Matemática,2,10
+18,Comunicación,1,15
+28,Historia,1,13
+66,Matemática,3,16
+44,Historia,4,16
+35,Matemática,1,9
+108,Inglés,1,7
+75,Ciencia y Tecnología,1,8
+101,Inglés,3,15
+18,Inglés,1,13
+5,Ciencia y Tecnología,4,11
+56,Ciencia y Tecnología,3,17
+101,Ciencia y Tecnología,3,16
+117,Ciencia y Tecnología,4,15
+45,Matemática,4,13
+14,Matemática,2,16
+68,Matemática,1,12
+38,Ciencia y Tecnología,1,13
+106,Comunicación,1,14
+74,Matemática,4,8
+29,Comunicación,4,15
+116,Comunicación,4,15
+88,Matemática,1,12
+99,Matemática,4,12
+67,Inglés,1,12
+53,Ciencia y Tecnología,3,16
+86,Matemática,1,16
+16,Matemática,1,11
+73,Inglés,1,17
+63,Ciencia y Tecnología,2,13
+58,Ciencia y Tecnología,4,13
+115,Comunicación,4,13
+52,Inglés,3,9
+16,Inglés,4,14
+112,Inglés,1,11
+23,Inglés,2,13
+31,Matemática,2,14
+9,Inglés,4,16
+98,Historia,1,16
+60,Comunicación,4,13
+2,Historia,2,14
+7,Matemática,4,--
+71,Matemática,4,13
+20,Inglés,3,11
+107,Ciencia y Tecnología,4,12
+64,Matemática,2,11
+2,Historia,4,15
+24,Matemática,3,11
+103,Historia,3,17
+65,Inglés,4,13
+17,Ciencia y Tecnología,4,11
+99,Comunicación,3,13
+10,Inglés,3,13
+114,comunicacion,4,18
+115,Inglés,2,8
+32,Inglés,3,10
+17,Matemática,3,14
+99,Matemática,3,15
+14,Comunicación,3,18
+56,Ciencia y Tecnología,2,11
+102,Ciencia y Tecnología,4,15
+29,Historia,4,14
+71,Comunicación,3,12
+69,Historia,1,16
+104,Historia,3,12
+61,Comunicación,1,16
+65,Matemática,4,14
+101,Comunicación,2,17
+87,Ciencia y Tecnología,3,15
+53,Inglés,3,14
+69,Comunicación,1,13
+47,Ciencia y Tecnología,2,14
+43,Ciencia y Tecnología,2,10
+72,Historia,1,16
+117,Comunicación,4,15
+25,Ciencia y Tecnología,2,11
+51,Comunicación,2,12
+29,Inglés,1,13
+46,Comunicación,4,
+45,Ciencia y Tecnología,2,14
+106,Ciencia y Tecnología,3,13
+110,Comunicación,2,13
+57,Inglés,3,15
+108,Inglés,4,12
+94,Matemática,3,14
+104,Inglés,2,14
+3,Inglés,2,12
+39,Inglés,1,13
+67,Historia,1,14
+105,Ciencia y Tecnología,2,12
+61,Comunicación,4,18
+95,Comunicación,3,11
+26,Comunicación,2,12
+38,Inglés,1,12
+98,Ciencia y Tecnología,3,15
+92,Ciencia y Tecnología,2,15
+47,Comunicación,4,12
+87,Matemática,2,13
+53,Historia,1,17
+19,Comunicación,2,14
+50,Historia,4,17
+73,Historia,2,17
+95,Inglés,2,10
+16,Ciencia y Tecnología,2,13
+64,Matemática,4,7
+96,Comunicación,4,15
+112,Comunicación,3,13
+30,Matemática,4,15
+29,Ciencia y Tecnología,3,12
+39,Ciencia y Tecnología,4,15
+113,Historia,1,16
+53,Matemática,4,18
+8,Inglés,1,10
+108,Historia,2,13
+71,Historia,3,15
+96,Historia,3,16
+92,Ciencia y Tecnología,1,10
+84,Ciencia y tecnologia,2,9
+66,Matemática,4,16
+16,Historia,3,13
+102,Inglés,1,12
+55,Ciencia y Tecnología,3,14
+72,Inglés,4,13
+114,Matemática,3,16
+54,Ciencia y Tecnología,3,13
+54,Ciencia y Tecnología,4,13
+51,Historia,3,12
+55,Ciencia y Tecnología,4,14
+89,Ciencia y Tecnología,3,11
+18,Matemática,4,14
+45,Ciencia y Tecnología,1,16
+115,Inglés,1,11
+20,Historia,3,
+30,Comunicación,1,13
+36,Comunicación,1,14
+114,Historia,4,18
+92,Historia,2,15
+15,Inglés,1,15
+86,Matemática,2,11
+67,Matemática,3,13
+93,Comunicación,3,13
+70,Historia,3,12
+8,MATEMÁTICA,2,12
+95,Comunicación,2,12
+1,Matemática,3,16
+62,Ciencia y Tecnología,4,7
+29,Historia,1,16
+83,Matemática,3,12
+17,Historia,4,15
+18,Historia,3,15
+51,Comunicación,1,13
+47,Comunicación,2,14
+14,Comunicación,2,18
+19,Historia,1,16
+78,Comunicación,3,12
+49,Inglés,2,16
+22,Historia,4,14
+14,Ciencia y Tecnología,4,16
+35,Historia,1,13
+88,Matemática,2,13
+13,Comunicación,1,16
+71,Matemática,2,12
+24,Historia,1,16
+55,Matemática,1,14
+83,Inglés,3,12
+59,Historia,2,12
+103,Comunicación,1,19
+95,Comunicación,4,12
+50,Inglés,2,15
+31,Comunicación,4,18
+21,Inglés,4,14
+14,Inglés,2,17
+65,Historia,4,14
+40,Matemática,1,8
+60,Ciencia y Tecnología,2,12
+13,Ciencia y Tecnología,3,16
+21,Inglés,2,16
+91,Historia,3,16
+93,Ciencia y Tecnología,4,13
+76,Ciencia y Tecnología,2,7
+16,Ciencia y Tecnología,3,9
+86,Inglés,2,15
+45,Inglés,2,16
+69,Historia,2,19
+22,Comunicación,2,14
+117,Historia,4,16
+1,Inglés,4,16
+109,Historia,3,16
+37,Matemática,2,13
+96,Inglés,2,14
+106,Inglés,4,12
+50,Matemática,2,14
+18,Ciencia y Tecnología,1,12
+74,Comunicación,2,15
+101,Comunicación,4,15
+65,Ciencia y Tecnología,1,12
+27,Comunicación,3,17
+91,Historia,2,15
+19,Matemática,4,12
+112,Matemática,3,9
+10,Matemática,3,15
+50,Comunicación,2,16
+64,Ciencia y Tecnología,4,14
+9,Ciencia y Tecnología,3,15
+57,Comunicación,2,12
+100,Comunicación,2,13
+86,Matemática,3,15
+41,Inglés,1,17
+10,Comunicación,4,17
+31,Historia,4,20
+52,Comunicación,4,14
+31,Inglés,3,16
+69,Inglés,4,16
+50,Inglés,3,14
+94,Inglés,4,15
+19,Ciencia y Tecnología,4,12
+62,Matemática,4,10
+30,Inglés,2,13
+99,Inglés,2,9
+105,Matemática,2,10
+35,Comunicación,4,10
+76,Historia,2,10
+7,Historia,1,16
+32,Ciencia y Tecnología,1,8
+17,Inglés,3,15
+68,Inglés,4,17
+83,Ciencia y Tecnología,4,12
+56,Matemática,4,10
+82,Historia,4,12
+36,Ciencia y Tecnología,3,16
+101,Inglés,1,15
+60,Historia,1,16
+72,Inglés,2,13
+111,Historia,3,17
+24,Comunicación,2,
+63,comunicacion,1,16
+120,Comunicación,4,16
+86,Matemática,4,17
+64,Ciencia y Tecnología,3,11
+106,Historia,1,13
+82,Matemática,4,16
+115,Matemática,4,10
+89,Comunicación,2,15
+75,Inglés,3,9
+100,Inglés,4,13
+41,Historia,1,18
+14,Inglés,3,17
+78,Historia,2,13
+44,Comunicación,2,14
+6,Matemática,2,12
+71,Inglés,1,13
+6,Comunicación,4,12
+86,Historia,4,14
+81,Ciencia y Tecnología,4,10
+73,Ciencia y Tecnología,4,15
+57,Matemática,2,13
+93,Historia,1,16
+97,Historia,3,16
+56,Historia,2,12
+69,Inglés,3,18
+36,Inglés,1,12
+4,Inglés,1,12
+83,Inglés,1,13
+117,Matemática,2,14
+25,Matemática,2,14
+117,Ciencia y Tecnología,3,12
+65,Historia,3,15
+94,Comunicación,1,12
+66,Inglés,2,17
+21,Comunicación,2,16
+38,Historia,2,15
+63,Comunicación,4,13
+75,Matemática,4,12
+60,Inglés,2,15
+82,Matemática,3,13
+38,Matemática,4,14
+41,Comunicación,3,19
+112,Ciencia y Tecnología,1,12
+88,Matemática,4,15
+68,Ciencia y Tecnología,4,14
+8,Ciencia y Tecnología,1,12
+57,Comunicación,4,14
+66,Historia,1,14
+35,Inglés,1,14
+41,Historia,3,19
+81,Ciencia y Tecnología,3,9
+67,Matemática,1,11
+87,Matemática,1,12
+36,Matemática,2,13
+107,Historia,1,15
+47,Matemática,2,13
+46,comunicacion,2,14
+96,Historia,1,14
+69,Matemática,1,15
+83,Comunicación,2,13
+105,Ciencia y Tecnología,4,12
+9,Comunicación,4,18
+37,Ciencia y Tecnología,3,12
+82,Comunicación,4,14
+2,Comunicación,3,14
+62,Ciencia y Tecnología,2,9
+89,Matemática,3,13
+50,Historia,2,17
+53,Matemática,1,14
+85,Ciencia y Tecnología,3,13
+112,Ciencia y Tecnología,2,10
+112,Matemática,1,9
+3,Matemática,2,11
+57,Historia,3,17
+79,Matemática,2,9
+64,Matemática,1,9
+105,Historia,3,14
+31,Ciencia y Tecnología,2,13
+93,Comunicación,1,11
+101,Historia,3,17
+62,Historia,2,10
+73,Comunicación,3,13
+25,Inglés,2,12
+12,Historia,1,16
+28,Ciencia y Tecnología,4,13
+27,Matemática,1,10
+113,Historia,2,13
+37,Matemática,1,13
+88,Inglés,3,17
+107,Inglés,2,16
+3,Historia,3,13
+32,Ciencia y Tecnología,4,12
+81,Inglés,2,10
+30,Inglés,1,14
+110,Inglés,4,11
+47,Historia,4,12
+113,Comunicación,1,15
+46,Comunicación,1,10
+90,Ciencia y Tecnología,4,17
+116,Historia,1,13
+71,Inglés,2,15
+66,Matemática,2,16
+106,Historia,4,15
+107,Ciencia y Tecnología,3,13
+36,Comunicación,3,12
+52,Matemática,3,8
+38,Comunicación,2,16
+92,Inglés,4,12
+74,Historia,1,10
+26,Inglés,2,12
+5,Matemática,2,11
+108,Matemática,1,10
+46,Inglés,3,16
+112,Matemática,2,9
+103,Inglés,1,18
+8,Ciencia y Tecnología,3,11
+39,Inglés,3,14
+17,Ciencia y Tecnología,2,12
+1,Comunicación,3,15
+48,Matemática,4,16
+74,Matemática,2,9
+96,Matemática,1,12
+46,Ciencia y Tecnología,2,15
+24,Ciencia y Tecnología,1,12
+10,Matemática,2,15
+9,Comunicación,1,12
+23,Ciencia y Tecnología,4,12
+25,Ciencia y Tecnología,3,
+64,Historia,4,11
+58,Matemática,4,11
+78,Inglés,2,9
+56,Ciencia y tecnologia,4,16
+97,Inglés,4,16
+69,Matemática,3,13
+79,Ciencia y Tecnología,2,13
+68,Historia,1,14
+81,Comunicación,3,13
+83,Comunicación,1,11
+17,Comunicación,4,17
+23,Matemática,3,9
+73,Historia,4,19
+64,Comunicación,3,s/n
+42,Inglés,1,7
+88,Comunicación,3,17
+61,Ciencia y Tecnología,1,16
+5,Comunicación,3,13
+118,Historia,2,13
+39,Historia,2,15
+83,Historia,1,
+3,Inglés,3,15
+87,Matemática,4,10
+93,Inglés,4,12
+73,Matemática,2,
+6,Inglés,2,13
+113,Historia,4,16
+50,Comunicación,4,15
+87,Ciencia y Tecnología,4,15
+113,Matemática,1,13
+51,Ciencia y Tecnología,2,11
+60,Historia,3,18
+30,Ciencia y Tecnología,2,17
+101,Historia,1,15
+1,Historia,2,17
+96,Ciencia y Tecnología,4,12
+95,Matemática,3,11
+15,Comunicación,2,16
+22,Ciencia y Tecnología,1,13
+63,Matemática,2,13
+34,Ciencia y Tecnología,2,10
+2,Ciencia y Tecnología,4,11
+37,Matemática,3,13
+48,Ciencia y Tecnología,4,15
+81,Historia,3,13
+11,Inglés,3,15
+83,Matemática,2,13
+59,Comunicación,1,12
+17,Comunicación,3,15
+29,Matemática,1,16
+55,Comunicación,3,10
+85,Matemática,2,9
+18,Matemática,2,13
+8,Comunicación,4,16
+85,Ciencia y Tecnología,4,11
+56,Comunicación,4,12
+99,INGLES,1,9
+49,Comunicación,3,15
+54,Inglés,1,16
+8,Inglés,4,12
+77,Matemática,2,17
+74,Ciencia y Tecnología,1,11
+51,Matemática,3,15
+113,Matemática,3,9
+100,Matemática,4,11
+100,Historia,4,15
+107,Inglés,3,12
+114,Ciencia y Tecnología,3,17
+102,Matemática,4,14
+75,Inglés,2,12
+114,Matemática,4,14
+66,Ciencia y Tecnología,4,15
+115,Matemática,3,11
+83,Matemática,1,14
+106,Matemática,4,12
+109,Comunicación,2,12
+47,Historia,3,15
+109,Comunicación,4,11
+18,Comunicación,3,15
+99,Comunicación,1,--
+120,Ciencia y Tecnología,3,13
+76,Ciencia y Tecnología,4,13
+20,Comunicación,2,12
+73,Comunicación,4,15
+110,Comunicación,3,16
+13,Matemática,4,17
+69,Ciencia y Tecnología,1,9
+47,Historia,1,14
+104,Ciencia y tecnologia,4,14
+16,Inglés,1,9
+118,Historia,1,11
+80,Matemática,3,12
+49,Ciencia y Tecnología,1,14
+34,Matemática,1,7
+47,Inglés,4,14
+19,Ciencia y Tecnología,3,13
+29,Comunicación,3,15
+119,Historia,3,12
+42,Comunicación,1,9
+50,Matemática,3,13
+92,Matemática,3,15
+68,Comunicación,4,13
+41,ingles ,2,18
+39,Historia,3,16
+53,Inglés,1,16
+104,Comunicación,3,13
+51,Inglés,2,10
+79,Comunicación,2,11
+97,Historia,1,14
+81,Comunicación,4,13
+7,Comunicación,3,16
+45,Comunicación,4,17
+94,Ciencia y Tecnología,4,14
+51,Comunicación,4,13
+18,Inglés,4,16
+51,Matemática,4,8
+35,Matemática,3,13
+42,Comunicación,4,12
+69,Comunicación,3,16
+50,Comunicación,1,25
+62,Inglés,2,12
+103,Comunicación,2,17
+8,Matemática,1,13
+103,Matemática,1,16
+106,historia ,2,13
+76,Inglés,1,8
+108,Matemática,4,11
+78,Historia,1,11
+81,Historia,1,16
+102,Ciencia y Tecnología,3,13
+36,Ciencia y Tecnología,4,14
+58,Historia,2,11
+73,Ciencia y Tecnología,2,15
+44,Ciencia y Tecnología,4,17
+87,Historia,4,17
+1,Ciencia y Tecnología,3,16
+80,Inglés,3,13
+114,Inglés,3,18
+78,Ciencia y Tecnología,4,13
+66,Inglés,4,10
+38,Inglés,3,15
+32,Comunicación,3,15
+80,Matemática,4,16
+7,Ciencia y Tecnología,2,16
+43,Matemática,4,
+17,Matemática,4,9
+89,Comunicación,3,13
+100,Inglés,1,11
+65,Comunicación,1,12
+117,Historia,3,14
+1,Inglés,3,14
+95,Ciencia y Tecnología,1,10
+11,Inglés,4,20
+75,Comunicación,3,12
+90,Matemática,4,11
+60,Matemática,3,AD
+76,Ciencia y Tecnología,3,7
+88,Ciencia y Tecnología,2,14
+44,Comunicación,1,15
+26,Historia,1,13
+30,historia ,2,17
+10,Inglés,4,17
+102,Inglés,2,13
+15,Ciencia y Tecnología,1,11
+48,Ciencia y Tecnología,3,13
+84,Inglés,4,11
+98,Ciencia y Tecnología,2,16
+57,Matemática,1,12
+28,Ciencia y Tecnología,2,13
+8,Historia,1,14
+21,Historia,4,16
+47,Matemática,3,12
+76,Matemática,2,12
+24,Historia,2,15
+103,Inglés,4,19
+76,Ciencia y Tecnología,1,9
+28,Inglés,2,10
+61,Matemática,3,14
+20,Ciencia y Tecnología,3,9
+29,Historia,3,16
+112,Inglés,2,9
+76,Matemática,4,11
+110,Ciencia y Tecnología,1,9
+42,MATEMÁTICA,1,10
+116,Ciencia y Tecnología,2,16
+51,Comunicación,3,13
+63,Ciencia y Tecnología,1,15
+114,Matemática,1,14
+34,Comunicación,1,9
+119,Ciencia y Tecnología,3,14
+8,Matemática,3,11
+105,Historia,4,15
+104,Ciencia y Tecnología,3,14
+22,Matemática,2,16
+40,Historia,4,12
+31,Inglés,4,17
+66,Historia,3,13
+15,Inglés,4,16
+21,Matemática,2,12
+5,Ciencia y Tecnología,1,11
+94,Historia,2,13
+119,Historia,1,18
+7,Ciencia y Tecnología,4,19
+100,Ciencia y Tecnología,1,9
+77,Comunicación,2,17
+95,Historia,2,12
+105,Inglés,1,11
+111,Historia,4,15
+37,Comunicación,1,s/n
+66,Inglés,3,17
+82,Matemática,2,7
+14,Ciencia y Tecnología,2,17
+85,Ciencia y Tecnología,2,14
+97,Matemática,3,14
+69,Inglés,1,15
+46,Historia,2,14
+74,Inglés,4,13
+66,Historia,4,16
+104,Matemática,4,10
+117,Matemática,1,12
+92,Comunicación,2,15
+19,Inglés,4,18
+17,Inglés,2,14
+115,Comunicación,2,12
+114,Comunicación,3,16
+56,Historia,3,14
+46,Ciencia y Tecnología,3,12
+39,Historia,1,15
+115,Ciencia y Tecnología,1,10
+17,Ciencia y Tecnología,1,
+68,Matemática,3,12
+17,Matemática,1,12
+93,Inglés,1,9
+1,Inglés,1,16
+45,Historia,2,16
+9,Ciencia y Tecnología,4,17
+14,Matemática,1,18
+98,Matemática,1,11
+101,Matemática,1,10
+46,Matemática,2,6
+13,Historia,3,18
+43,Comunicación,1,11
+7,Historia,3,16
+16,Historia,4,12
+33,Inglés,2,15
+88,Matemática,3,16
+84,Comunicación,2,12
+28,Historia,3,11
+7,Historia,4,16
+6,Inglés,1,16
+27,Ciencia y Tecnología,4,12
+12,Comunicación,1,8
+37,Matemática,4,15
+112,Historia,4,13
+119,Inglés,3,13
+17,Comunicación,2,14
+67,Matemática,4,13
+90,Comunicación,1,12
+77,Historia,4,20
+109,Ciencia y Tecnología,4,14
+36,Inglés,3,13
+43,Comunicación,3,10
+10,Inglés,2,17
+29,Inglés,2,17
+48,Comunicación,3,14
+26,Matemática,4,16
+83,Historia,4,14
+111,Comunicación,4,
+33,Comunicación,2,14
+1,Matemática,4,11
+100,Matemática,1,10
+24,Comunicación,4,15
+68,Comunicación,2,16
+1,Comunicación,2,15
+94,Inglés,2,12
+98,Matemática,4,16
+28,Comunicación,4,10
+12,Ciencia y Tecnología,1,9
+54,Matemática,4,12
+28,Matemática,3,8
+13,Matemática,3,18
+45,Historia,3,17
+81,Ciencia y Tecnología,1,13
+59,Matemática,1,12
+91,Ciencia y Tecnología,1,12
+78,Comunicación,1,12
+43,Matemática,3,11
+69,Inglés,2,13
+101,Inglés,2,16
+86,Ciencia y Tecnología,2,14
+14,Historia,1,16
+34,Matemática,2,8
+84,Historia,2,10
+102,Inglés,3,14
+114,Inglés,4,17
+113,Matemática,4,14
+16,Inglés,3,15
+74,Comunicación,3,12
+68,Matemática,4,17
+110,Inglés,3,12
+35,Ciencia y Tecnología,4,14
+31,Inglés,1,15
+22,Comunicación,1,16
+30,Inglés,3,16
+102,Historia,2,16
+90,Inglés,4,15
+32,Matemática,3,13
+83,Historia,2,12
+75,Comunicación,4,11
+12,Comunicación,4,12
+95,Historia,3,14
+59,Ciencia y Tecnología,2,12
+94,Historia,4,16
+78,Historia,3,9
+4,Comunicación,3,12
+98,Comunicación,3,14
+2,Comunicación,1,13
+62,Inglés,4,10
+8,Comunicación,1,10
+27,Historia,1,13
+41,Ciencia y Tecnología,4,19
+89,Matemática,2,11
+75,Historia,2,12
+5,Comunicación,2,14
+63,Inglés,3,15
+97,Matemática,1,11
+95,Matemática,1,11
+84,Inglés,1,13
+77,Comunicación,3,13
+25,Comunicación,1,10
+108,Ciencia y Tecnología,2,12
+116,Comunicación,1,12
+98,Matemática,2,15
+82,Comunicación,1,12
+119,Historia,2,15
+19,Matemática,3,17
+38,Ciencia y Tecnología,2,13
+96,Ciencia y Tecnología,2,15
+52,Comunicación,3,11
+52,Ciencia y Tecnología,3,12
+94,Historia,3,14
+67,Inglés,4,15
+96,Inglés,1,15
+120,Matemática,2,14
+34,Comunicación,2,10
+19,Comunicación,1,13
+107,Matemática,4,14
+62,Historia,4,9
+4,Historia,2,13
+2,Comunicación,4,14
+102,Historia,4,15
+27,Comunicación,2,14
+37,Comunicación,2,15
+3,Inglés,4,11
+32,Historia,3,14
+16,Matemática,3,13
+36,Historia,3,16
+86,Historia,4,14
+32,Comunicación,1,11
+1,Comunicación,4,16
+65,Matemática,1,16
+41,Matemática,4,17
+53,Ciencia y Tecnología,2,16
+17,Historia,1,15
+3,Comunicación,4,14
+104,Historia,2,
+6,Comunicación,3,13
+18,Ciencia y Tecnología,2,12
+54,Historia,4,17
+12,Historia,3,12
+11,Inglés,2,15
+58,Comunicación,1,13
+89,Ciencia y Tecnología,2,14
+81,Inglés,4,12
+40,Inglés,2,10
+55,Historia,1,14
+84,Comunicación,4,11
+80,Inglés,2,14
+116,Inglés,4,17
+18,Comunicación,2,13
+27,Matemática,4,14
+12,Inglés,1,15
+33,Comunicación,1,14
+89,Matemática,4,13
+105,Inglés,4,12
+72,Ciencia y Tecnología,1,11
+27,Inglés,2,13
+105,Historia,1,12
+31,Matemática,4,15
+75,Ciencia y Tecnología,2,9
+86,Comunicación,3,17
+72,Comunicación,3,14
+54,Inglés,3,13
+93,Comunicación,4,12
+4,Matemática,1,13
+102,Ciencia y Tecnología,2,17
+5,Inglés,1,10
+34,Comunicación,3,13
+79,Historia,1,11
+54,Ciencia y Tecnología,1,11
+15,Matemática,1,11
+80,Matemática,1,16
+18,Historia,4,13
+81,Matemática,3,14
+78,Matemática,4,11
+70,Historia,2,11
+83,Inglés,4,11
+43,Comunicación,4,
+61,Comunicación,3,18
+98,Ciencia y Tecnología,1,15
+6,Ciencia y Tecnología,3,14
+3,Matemática,3,12
+7,Comunicación,2,17
+11,Comunicación,1,16
+74,Inglés,2,10
+3,Inglés,1,10
+28,Comunicación,2,11
+4,Ciencia y Tecnología,1,11
+81,Inglés,1,11
+117,Comunicación,2,12
+107,Matemática,3,13
+88,Inglés,4,13
+72,Comunicación,1,13
+10,Matemática,4,
+7,Historia,2,15
+45,Historia,4,16
+40,Historia,1,11
+7,Inglés,1,20
+5,Matemática,1,12
+80,Comunicación,3,14
+105,Matemática,3,10
+38,Historia,3,17
+28,Matemática,2,11
+51,Historia,4,12
+82,Matemática,1,11
+50,Matemática,4,16
+108,Inglés,3,12
+9,Comunicación,2,13
+13,Ciencia y Tecnología,1,16
+67,Ciencia y Tecnología,4,16
+23,Comunicación,3,10
+82,Ciencia y Tecnología,2,9
+43,Historia,3,13
+68,Historia,3,16
+86,Ciencia y Tecnología,3,15
+5,Historia,2,13
+83,Comunicación,3,13
+41,Comunicación,2,20
+37,Historia,2,14
+89,Historia,2,14
+93,Matemática,3,15
+6,Matemática,3,14
+22,Inglés,3,16
+4,Inglés,3,15
+29,historia ,2,17
+85,Historia,2,10
+89,Historia,1,14
+62,Ciencia y Tecnología,3,10
+46,Historia,3,14
+67,Comunicación,3,16
+118,Matemática,2,8
+111,Comunicación,3,16
+109,Ciencia y Tecnología,1,14
+39,Matemática,3,12
+50,Ciencia y Tecnología,2,16
+20,Ciencia y Tecnología,1,7
+12,Inglés,4,16
+105,Inglés,3,11
+14,Comunicación,4,15
+67,Ciencia y tecnologia,2,16
+115,Inglés,3,11
+6,Historia,2,16
+22,Historia,2,15
+34,Inglés,2,11
+13,Ciencia y Tecnología,2,17
+103,Inglés,2,18
+79,Inglés,3,13
+6,Ciencia y Tecnología,4,14
+5,Inglés,3,11
+88,Comunicación,1,13
+2,Inglés,2,15
+103,Historia,4,20
+111,Comunicación,1,15
+23,Ciencia y Tecnología,1,9
+74,Ciencia y Tecnología,2,11
+36,Historia,1,11
+90,Comunicación,3,16
+106,Matemática,1,11
+1,Matemática,1,11
+98,Comunicación,1,18
+56,Matemática,2,14
+56,Ciencia y Tecnología,1,10
+87,Ciencia y Tecnología,2,15
+5,Matemática,3,12
+75,Matemática,2,9
+96,Matemática,3,11
+34,Historia,1,10
+110,Comunicación,1,13
+103,Ciencia y Tecnología,4,18
+53,Comunicación,3,18
+74,Matemática,1,14
+39,Ciencia y Tecnología,3,15
+84,Ciencia y Tecnología,1,8
+86,Inglés,3,16
+91,Comunicación,4,15
+26,Historia,2,13
+42,Matemática,3,9
+21,Comunicación,1,14
+20,Comunicación,1,12
+92,Inglés,3,13
+95,Ciencia y Tecnología,4,12
+6,Comunicación,1,14
+82,Inglés,2,13
+116,Matemática,3,15
+35,Ciencia y Tecnología,1,9
+93,Ciencia y Tecnología,1,12
+42,Comunicación,3,11
+63,Matemática,1,14
+4,Matemática,3,
+66,Comunicación,2,16
+43,Inglés,1,13
+96,Ciencia y Tecnología,3,13
+64,Matemática,3,10
+12,Matemática,4,10
+8,Comunicación,2,12
+55,Ciencia y Tecnología,1,11
+19,Inglés,2,15
+101,Inglés,4,16
+58,Matemática,3,9
+116,Ciencia y Tecnología,3,18
+117,Matemática,4,13
+64,Inglés,3,15
+64,Comunicación,2,12
+108,Historia,1,12
+90,Inglés,2,14
+1,Ciencia y Tecnología,2,
+23,Ciencia y Tecnología,2,10
+36,Ciencia y Tecnología,1,12
+13,Inglés,4,18
+45,Matemática,3,14
+81,Historia,2,10
+20,Ciencia y Tecnología,2,9
+93,Historia,2,14
+116,Inglés,2,18
+80,Matemática,2,10
+46,Ciencia y Tecnología,1,11
+47,Comunicación,1,12
+38,Ciencia y Tecnología,4,14
+87,Historia,1,15
+24,Matemática,1,12
+90,Inglés,1,13
+62,Comunicación,1,8
+59,Ciencia y Tecnología,1,9
+48,Historia,3,15
+26, matematica,2,12
+87,Comunicación,4,15
+37,Historia,4,13
+3,Matemática,1,11
+44,Ciencia y Tecnología,1,15
+37,Ciencia y Tecnología,4,11
+27,Historia,4,15
+61,Matemática,2,16
+67,Historia,4,17
+35,Historia,2,14
+93,Matemática,1,14
+99,Ciencia y Tecnología,4,12
+98,Comunicación,4,15
+69,Ciencia y Tecnología,4,15
+58,Comunicación,2,12
+52,Ciencia y Tecnología,4,11
+19,Inglés,1,15
+34,Comunicación,4,11
+72,Ciencia y Tecnología,4,13
+106,Ciencia y Tecnología,1,11
+18,Historia,2,18
+49,Comunicación,4,17
+40,Matemática,4,6
+37,Inglés,4,14
+68,INGLES,2,13
+52,Inglés,4,9
+49,Ciencia y Tecnología,3,17
+24,Ciencia y Tecnología,3,13
+33,Inglés,4,13
+114,Ciencia y Tecnología,4,15
+113,Ciencia y Tecnología,2,13
+70,Historia,1,11
+77,Historia,1,15
+92,Comunicación,3,14
+106,Comunicación,3,16
+78,Ciencia y Tecnología,2,13
+67,Ciencia y Tecnología,1,17
+106,Comunicación,4,17
+105,Comunicación,3,11
+72,Comunicación,2,11
+74,Comunicación,1,10
+78,Inglés,4,12
+101,Historia,4,17
+63,Ciencia y Tecnología,3,15
+85,Historia,4,15
+63,Inglés,1,99
+118,Matemática,3,9
+112,Historia,3,12
+62,Historia,1,9
+45,Comunicación,2,15
+4,Historia,4,14
+59,Inglés,1,9
+41,Inglés,3,18
+91,Inglés,3,13
+34,Ciencia y Tecnología,4,9
+106,Ciencia y Tecnología,4,13
+100,Comunicación,1,13
+3,Historia,2,10
+7,Inglés,2,16
+58,Matemática,1,13
+47,Inglés,2,14
+47,Ciencia y Tecnología,1,10
+42,Matemática,4,13
+72,Inglés,1,12
+97,Ciencia y Tecnología,1,11
+77,Ciencia y Tecnología,4,15
+61,Inglés,3,16
+26,Comunicación,1,12
+120,Comunicación,2,16
+18,Comunicación,4,17
+20,Comunicación,3,12
+52,comunicacion,1,13
+70,Comunicación,1,15
+45,Inglés,3,16
+42,Ciencia y Tecnología,1,11
+118,Ciencia y Tecnología,4,13
+24,ingles ,4,11
+85,Matemática,4,11
+107,ingles ,1,12
+113,Comunicación,3,17
+103,Ciencia y Tecnología,3,15
+99,Inglés,4,13
+33,Inglés,1,12
+9,Inglés,1,14
+74,Inglés,3,13
+58,Ciencia y Tecnología,2,10
+2,Historia,3,15
+78,Inglés,3,11
+36,Inglés,2,11
+5,Ciencia y Tecnología,3,10
+9,Comunicación,3,15
+61,Comunicación,2,15
+44,Inglés,4,12
+96,Comunicación,4,15
+104,Historia,1,17
+111,Ciencia y Tecnología,4,
+118,Ciencia y Tecnología,3,14
+55,Inglés,2,15
+92,Comunicación,4,12
+58,Inglés,4,12
+67,Comunicación,1,17
+97,Comunicación,1,13
+68,Ciencia y Tecnología,3,15
+26,Ciencia y Tecnología,3,12
+85,Matemática,1,11
+25,Historia,4,13
+96,Inglés,3,11
+70,Ciencia y Tecnología,1,15
+76,Historia,4,13
+84,Ciencia y Tecnología,4,12
+17,Historia,3,15
+110,Ciencia y Tecnología,2,10
+60,Ciencia y Tecnología,1,14
+2,Ciencia y Tecnología,1,15
+78,Matemática,1,10
+61,Historia,2,17
+94,Inglés,1,12
+40,Inglés,3,10
+48,Comunicación,2,16
+71,Historia,1,11
+9,Ciencia y Tecnología,2,14
+100,Comunicación,4,12
+84,Historia,1,9
+60,Historia,2,16
+78,Matemática,3,11
+63,Inglés,2,14
+99,Historia,2,13
+46,Inglés,1,12
+25,Ciencia y Tecnología,4,11
+48,Inglés,2,12
+55,Historia,2,14
+52,Inglés,1,11
+30,Comunicación,4,16
+38,Ciencia y Tecnología,3,12
+33,Historia,2,14
+94,Comunicación,3,14
+12,Inglés,3,10
+37,Inglés,1,15
+86,Ciencia y tecnologia,4,15
+60,Comunicación,3,15
+58,Historia,1,8
+104,Comunicación,1,12
+102,Matemática,3,13
+109,Historia,1,12
+47,Inglés,3,10
+61,Ciencia y Tecnología,2,18
+54,Comunicación,2,12
+86,Historia,1,15
+6,Ciencia y Tecnología,1,12
+54,Matemática,3,15
+29,Ciencia y Tecnología,1,15
+59,Comunicación,4,14
+59,Inglés,3,12
+80,Ciencia y Tecnología,1,12
+76,Comunicación,4,11
+75,Inglés,1,11
+45,Ciencia y Tecnología,3,15
+48,Comunicación,4,15
+53,Ciencia y Tecnología,1,16
+96,Ciencia y Tecnología,1,10
+97,Historia,4,15
+111,Matemática,4,15
+45,Comunicación,1,14
+8,Matemática,4,10
+119,Ciencia y Tecnología,2,16
+106,Inglés,2,10
+43,Ciencia y Tecnología,3,12
+80,Comunicación,4,14
+71,Comunicación,4,14
+37,Inglés,3,16
+36,Historia,2,16
+115,Ciencia y Tecnología,2,10
+23,Inglés,3,9
+14,Comunicación,1,18
+4,Inglés,4,14
+63,Historia,1,16
+23,Comunicación,1,14
+20,Inglés,4,13
+102,Inglés,4,16
+9,Historia,1,16
+53,Matemática,3,17
+119,Comunicación,2,15
+106,Matemática,3,14
+69,Comunicación,2,16
+98,Ciencia y Tecnología,4,13
+96,Matemática,4,17
+30,Inglés,4,14
+4,Matemática,2,14
+96,Comunicación,1,
+65,historia ,1,14
+92,Matemática,2,7
+44,Inglés,1,17
+44,Comunicación,3,15
+11,Historia,1,17
+14,Historia,3,20
+78,Ciencia y Tecnología,1,6
+86,Historia,3,17
+70,Inglés,1,11
+91,Matemática,4,14
+2,Historia,1,11
+113,Comunicación,4,18
+61,Inglés,2,15
+34,Matemática,3,5
+101,Matemática,3,15
+115,Historia,3,11
+103,Ciencia y Tecnología,1,18
+49,Historia,2,13
+79,Ciencia y Tecnología,4,13
+57,Matemática,3,13
+86,Inglés,1,14
+37,Historia,3,14
+10,Ciencia y Tecnología,4,19
+46,Historia,4,13
+23,Historia,1,15
+95,Inglés,1,9
+71,Historia,2,15
+34,Inglés,4,12
+39,Matemática,1,13
+115,Historia,4,15
+109,Inglés,4,13
+37,Ciencia y Tecnología,1,9
+110,Ciencia y Tecnología,3,10
+70,Historia,4,12
+21,Inglés,1,11
+55,Historia,3,13
+76,Historia,1,11
+83,Ciencia y Tecnología,2,11
+77,Comunicación,1,16
+42,Comunicación,2,11
+105,Ciencia y Tecnología,3,8
+97,Comunicación,3,15
+31,Historia,1,13
+6,Inglés,3,12
+21,Historia,2,14
+119,Matemática,3,12
+82,Comunicación,2,14
+49,Ciencia y Tecnología,2,15
+98,Comunicación,2,14
+31,Comunicación,1,15
+119,Comunicación,4,16
+5,Ciencia y Tecnología,2,9
+43,Ciencia y Tecnología,1,10
+37,Comunicación,3,15
+119,Comunicación,3,15
+38,Inglés,2,12
+25,Historia,3,11
+64,Historia,1,9
+97,Matemática,2,14
+67,Comunicación,2,15
+82,Ciencia y Tecnología,3,14
+1,Ciencia y Tecnología,4,15
+20,Historia,1,13
+15,Comunicación,1,13
+118,Historia,3,11
+54,Comunicación,3,
+94,Comunicación,2,12
+60,Ciencia y Tecnología,4,18
+73,Matemática,1,10
+81,Matemática,1,8
+93,Historia,3,14
+113,Inglés,4,13
+113,Inglés,3,14
+73,Ciencia y Tecnología,3,15
+35,Ciencia y Tecnología,3,15
+110,Matemática,1,10
+98,Inglés,1,16
+79,Ciencia y Tecnología,1,14
+118,Matemática,1,7
+117,Ciencia y Tecnología,1,16
+35,Ciencia y Tecnología,2,11
+119,Historia,4,15
+85,Comunicación,4,12
+43,Ciencia y Tecnología,4,11
+75,Historia,3,12
+8,Historia,4,14
+45,Inglés,4,15
+25,Historia,1,9
+13,Historia,2,17
+90,Matemática,3,12
+17,Inglés,4,13
+118,Comunicación,1,12
+52,Historia,4,12
+26,Inglés,4,12
+68,Ciencia y Tecnología,1,16
+51,Inglés,4,10
+39,Ciencia y Tecnología,1,12
+114,Matemática,2,10
+23,MATEMÁTICA,2,8
+105,Matemática,1,10
+39,Matemática,2,12
+97,Ciencia y Tecnología,2,15
+63,Comunicación,3,14
+61,Matemática,4,15
+41,Matemática,2,
+57,Matemática,4,10
+94,Matemática,1,11
+90,Matemática,2,12
+27,Matemática,2,14
+90,Comunicación,2,12
+2,Matemática,3,11
+18,Historia,1,15
+115,Historia,1,14
+64,Historia,2,12
+66,Inglés,1,14
+82,Inglés,4,13
+28,Ciencia y Tecnología,3,11
+18,Matemática,1,11
+22,Ciencia y Tecnología,4,18
+24,Inglés,2,13
+11,Historia,2,14
+46,Ciencia y Tecnología,4,17
+62,Comunicación,4,13
+108,Inglés,2,10
+51,Ciencia y Tecnología,4,11
+48,Historia,2,14
+89,Inglés,2,16
+5,Inglés,2,13
+51,Ciencia y Tecnología,1,11
+55,Inglés,1,12
+108,comunicacion,4,11
+50,Historia,1,14
+84,Historia,4,11
+8,Inglés,2,11
+30,Matemática,1,11
+74,Ciencia y Tecnología,3,14
+36,Matemática,4,8
+61,Inglés,1,16
+45,Historia,1,16
+25,Comunicación,4,11
+28,Historia,4,12
+58,Matemática,2,9
+56,Historia,4,12
+26,Inglés,1,8
+32,Inglés,2,9
+104,Inglés,4,14
+84,Comunicación,1,10
+51,Inglés,1,13
+97,Ciencia y Tecnología,4,15
+58,Ciencia y Tecnología,3,16
+113,Historia,3,15
+6,Historia,1,14
+38,Matemática,1,13
+112,Comunicación,1,14
+99,Inglés,3,12
+55,Matemática,2,12
+91,Ciencia y Tecnología,3,17
+42,Ciencia y Tecnología,3,13
+6,Historia,4,15
+33,Historia,1,13
+111,Inglés,1,14
+109,Matemática,3,9
+119,Matemática,2,17
+32,Inglés,4,14
+19,Ciencia y Tecnología,2,16
+14,Ciencia y Tecnología,1,17
+3,Comunicación,3,13
+50,Ciencia y Tecnología,4,17
+44,Historia,1,15
+39,Inglés,2,15
+61,Historia,4,19
+57,Comunicación,3,15
+1,Comunicación,1,13
+80,Inglés,4,11
+54,Historia,2,14
+42,Historia,2,12
+35,Matemática,2,9
+86,Inglés,4,17
+58,Ciencia y Tecnología,1,10
+29,ingles ,3,14
+3,Ciencia y Tecnología,3,12
+43,Inglés,2,10
+100,Matemática,3,8
+92,Matemática,4,7
+42,Inglés,2,8
+56,Inglés,4,10
+59,Comunicación,3,13
+96,Comunicación,3,15
+49,Ciencia y Tecnología,4,16
+20,Historia,4,15
+1,Historia,4,16
+35,Comunicación,1,
+2,Inglés,4,12
+115,Matemática,1,8
+27,Comunicación,1,14
+47,Matemática,1,10
+93,Matemática,2,9
+95,Ciencia y Tecnología,3,11
+27,Historia,2,16
+86,Comunicación,2,16
+119,Matemática,1,12
+13,Comunicación,2,17
+40,Comunicación,1,8
+71,Ciencia y Tecnología,2,14
+8,Inglés,3,17
+85,Comunicación,3,14
+32,Comunicación,2,13
+116,Inglés,3,12
+68,Comunicación,3,16
+29,Ciencia y Tecnología,2,15
+88,Historia,3,16
+91,Historia,1,15
+104,Comunicación,2,13
+7,Comunicación,4,14
+120,Inglés,4,14
+101,Comunicación,3,14
+50,Matemática,1,16
+10,Ciencia y Tecnología,3,17
+57,Historia,4,13
+50,Inglés,1,16
+35,Historia,4,15
+31,Comunicación,3,15
+10,Matemática,1,18
+16,Matemática,2,10
+54,Matemática,1,12
+114,Inglés,1,12
+54,Ciencia y Tecnología,2,12
+63,Matemática,4,12
+1,Historia,1,14
+120,Historia,3,16
+28,Comunicación,3,13
+33,Historia,3,14
+109,Inglés,3,12
+111,Matemática,2,16
+76,comunicacion,1,12
+48,Historia,4,14
+40,Historia,2,14
+12,Comunicación,2,12
+104,Inglés,3,15
+90,Historia,4,16
+120,Comunicación,1,16
+105,Comunicación,2,13
+85,INGLES,2,-1
+53,Comunicación,2,18
+24,Ciencia y Tecnología,2,14
+48,Inglés,3,13
+120,Inglés,3,15
+32,Historia,4,14
+112,Historia,1,13
+61,Historia,3,17
+58,Historia,3,11
+71,Inglés,4,16
+110,Matemática,4,10
+77,Comunicación,4,15
+118,Inglés,1,11
+66,Matemática,1,10
+116,Ciencia y Tecnología,1,14
+81,Matemática,4,11
+9,Matemática,1,12
+86,Comunicación,1,13
+48,Historia,1,13
+118,Comunicación,4,13
+44,Historia,2,14
+96,Historia,4,15
+95,Comunicación,1,12
+5,Historia,3,15
+115,Inglés,4,11
+13,Inglés,2,17
+6,Matemática,4,10
+73,Comunicación,2,16
+73,Matemática,4,14
+83,Ciencia y Tecnología,1,11
+30,Comunicación,3,16
+32,Comunicación,4,13
+85,Historia,1,13
+106,Matemática,2,13
+21,Matemática,4,12
+58,Inglés,3,12
+85,Matemática,3,14
+103,Historia,1,16
+115,Ciencia y Tecnología,4,13
+23,Inglés,1,10
+67,Comunicación,4,13
+103,Ciencia y Tecnología,2,15
+45,Matemática,1,16
+118,Ciencia y Tecnología,2,15
+32,Matemática,4,13
+112,Ciencia y Tecnología,4,10
+90,Comunicación,4,18
+14,Matemática,3,14
+82,Inglés,3,12
+72,Historia,3,14
+110,Historia,3,14
+99,Ciencia y Tecnología,2,13
+91,Matemática,3,10
+33,Matemática,1,9
+115,Matemática,2,10
+98,Historia,4,14
+25,Ciencia y Tecnología,1,9
+93,Matemática,4,13
+87,Inglés,3,16
+8,Comunicación,3,13
+77,Inglés,3,15
+100,comunicacion,3,12
+69,Ciencia y Tecnología,2,13
+119,comunicacion,1,14
+33,Historia,4,16
+90,Inglés,3,11
+10,Comunicación,3,18
+58,Comunicación,4,12
+31,Ciencia y Tecnología,1,16
+110,Ciencia y Tecnología,4,10
+97,Ciencia y Tecnología,3,10
+10,Historia,2,15
+15,Inglés,2,14
+39,Comunicación,3,17
+21,Matemática,1,11
+7,Matemática,3,13
+11,Matemática,3,13
+42,Inglés,4,12
+72,Historia,4,15
+87,Inglés,2,10
+85,Inglés,4,15
+86,Comunicación,4,16
+118,Comunicación,2,11
+58,Inglés,2,11
+84,Matemática,2,8
+88,Historia,4,15
+43,Inglés,3,10
+80,Ciencia y Tecnología,2,11
+33,Matemática,2,14
+1,Matemática,2,15
+109,Matemática,1,9
+35,Historia,3,14
+82,Historia,1,14
+65,Ciencia y Tecnología,4,12
+120,Inglés,1,14
+77,Matemática,1,14
+93,Inglés,2,12
+57,Historia,1,14
+117,Inglés,1,14
+82,Ciencia y Tecnología,4,13
+100,Historia,3,10
+34,Matemática,4,8
+35,Matemática,4,12
+63,Historia,2,14
+16,Historia,2,11
+33,Ciencia y Tecnología,1,13
+72,Inglés,3,9
+74,Historia,4,13
+36,Ciencia y Tecnología,2,14
+65,Matemática,3,11
+89,Ciencia y Tecnología,1,15
+49,Inglés,1,16
+66,Comunicación,3,15
+71,Matemática,1,14
+71,Ciencia y Tecnología,1,15
+112,Historia,2,12
+75,Historia,1,11
+102,Historia,3,15
+77,Ciencia y Tecnología,2,15
+84,Matemática,4,11
+68,Inglés,3,15
+118,Inglés,4,14
+119,Ciencia y Tecnología,4,16
+83,Matemática,4,10
+53,Ciencia y Tecnología,4,14
+40,Inglés,4,10
+80,Historia,2,14
+91,Historia,4,15
+87,Matemática,3,15
+60,MATEMÁTICA,4,14
+53,Historia,4,15
+28,MATEMÁTICA,1,11
+84,Historia,3,11
+120,Historia,1,15
+88,Historia,2,13
+97,Matemática,4,14
+5,Inglés,4,13
+52,Matemática,1,9
+29,Matemática,4,18
+44,Matemática,4,12
+75,Comunicación,1,11
+95,Matemática,2,6
+52,Historia,3,11
+11,Comunicación,3,17
+20,Inglés,1,10
+44,Ciencia y Tecnología,3,17
+20,Historia,2,14
+116,Historia,3,15
+52,Ciencia y Tecnología,1,10
+75,Comunicación,2,11
+49,Matemática,1,15
+79,Ciencia y Tecnología,3,12
+95,Inglés,4,13
+108,Comunicación,3,14
+41,Comunicación,1,18
+88,Ciencia y Tecnología,4,14
+26,Matemática,3,13
+39,Historia,4,17
+94,Matemática,4,10
+11,Matemática,1,10
+110,Matemática,3,13
+105,Ciencia y Tecnología,1,11
+114,Historia,3,15
+90,Historia,1,13
+19,Historia,3,17
+21,Historia,3,16
+85,Historia,3,12
+20,Ciencia y Tecnología,4,8
+77,Matemática,3,12
+59,Matemática,3,13
+75,Inglés,4,12
+102,Comunicación,4,16
+58,Inglés,1,13
+69,Comunicación,4,16
+4,Comunicación,1,15
+104,Matemática,3,18
+60,Matemática,1,16
+25,Inglés,1,8
+19,Historia,4,18
+112,Inglés,4,10
+39,Matemática,4,15
+114,Comunicación,1,16
+40,Ciencia y Tecnología,4,14
+54,Historia,1,12
+44,Historia,3,16
+17,Historia,2,16
+118,Matemática,4,10
+51,Historia,1,12
+64,Inglés,4,11
+23,Inglés,4,12
+41,Inglés,4,19
+116,Historia,2,15
+50,Inglés,4,14
+100,Matemática,2,11
+11,Matemática,2,14
+9,Matemática,2,12
+79,Historia,4,16
+36,Matemática,3,9
+76,Matemática,1,9
+57,Ciencia y Tecnología,2,12
+52,Matemática,2,7
+80,Comunicación,2,12
+98,Inglés,4,20
+113,Inglés,2,16
+2,Inglés,3,13
+39,Inglés,4,14
+74,Historia,3,12
+70,Ciencia y Tecnología,3,14
+107,Historia,4,13
+69,Matemática,4,13
+103,Matemática,2,15
+13,Matemática,2,15
+104,Matemática,2,15
+119,Matemática,4,14
+31,Matemática,1,19
+65,Historia,2,11
+111,Inglés,3,16
+104,Ciencia y Tecnología,1,12
+33,Comunicación,3,14
+77,Ciencia y Tecnología,1,16
+64,Comunicación,4,10
+95,Historia,4,13
+29,Matemática,3,14
+10,Ciencia y Tecnología,2,15
+91,Comunicación,3,16
+49,Inglés,4,12
+103,Comunicación,4,18
+55,Matemática,3,12
+24,Inglés,3,10
+38,Comunicación,4,16
+116,Matemática,1,12
+2,Matemática,2,11
+23,Historia,4,12
+60,Comunicación,1,16
+117,Comunicación,1,14
+48,Inglés,4,15
+61,Inglés,4,16
+76,Inglés,4,9
+120,Ciencia y Tecnología,4,18
+39,Ciencia y Tecnología,2,14
+85,Comunicación,2,13
+7,Ciencia y Tecnología,3,17
+107,Inglés,4,12
+75,Matemática,3,12
+17,Ciencia y Tecnología,3,14
+62,Historia,3,11
+24,Comunicación,3,16
+109,Ciencia y Tecnología,2,10
+82,Historia,3,15
+55,Inglés,4,-1
+57,Ciencia y Tecnología,3,14
+65,Inglés,3,13
+44,Matemática,1,12
